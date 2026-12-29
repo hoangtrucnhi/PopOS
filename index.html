@@ -2882,7 +2882,7 @@ function openKrModal(opts) {
     <div class="field"><label>Tên Key Result (KR)</label><input id="kf_title" class="input" value="${esc(k ? k.title : '')}" placeholder="Ví dụ: Đạt 20 người dùng thử cuộc họp thật" /></div>
     <div class="grid-2">
       <div class="field"><label>Thuộc Objective</label><select id="kf_obj" class="select">${objOpts}</select></div>
-      <div class="field"><label>Nhóm việc mặc định (gợi ý nhanh khi tạo việc)</label><select id="kf_cat" class="select">${catOpts}</select></div>
+      <div class="field"><label>Nhóm việc mặc định</label><select id="kf_cat" class="select">${catOpts}</select></div>
     </div>
     <div class="grid-3">
       <div class="field"><label>Giá trị hiện tại</label><input id="kf_cur" type="number" step="any" class="input tabular" value="${k ? Number(k.current || 0) : 0}" /></div>
